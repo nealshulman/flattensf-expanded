@@ -4,6 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Flatten SF Further</title>
+<link rel="canonical" href="https://flattensf-expanded.vercel.app/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "@id": "https://flattensf-expanded.vercel.app/#app",
+  "name": "Flatten SF Further",
+  "url": "https://flattensf-expanded.vercel.app/",
+  "description": "A San Francisco route planner that minimizes climbing within a distance limit for walking and biking.",
+  "author": {
+    "@type": "Person",
+    "@id": "https://nealshulman.com/#person",
+    "name": "Neal Shulman",
+    "url": "https://nealshulman.com/"
+  },
+  "isBasedOn": {
+    "@type": "WebApplication",
+    "name": "Flatten SF",
+    "url": "https://flattensf.com/",
+    "author": { "@type": "Person", "name": "Drew Edwards", "url": "https://almostimplemented.com/" }
+  }
+}
+</script>
 <meta name="description" content="Find a San Francisco walking or biking route with the least climbing. Explore routes up to 400% longer than the shortest distance.">
 <!--__HEAD_EXTRA__-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -101,6 +124,9 @@
   <div class="turns" id="turns" hidden></div>
   <details>
     <summary>How this works</summary>
+    <p class="fine"><a href="https://nealshulman.com/" rel="author">Neal Shulman</a>
+    expanded Drew Edwards’ Flatten SF to let you set a detour limit and
+    export the exact route to Google My Maps.</p>
     <p class="fine">Routes are computed in your browser over 160,000 street
     segments, with USGS 1&nbsp;m lidar elevation on the Overture /
     OpenStreetMap street graph. The slider runs the whole trade-off between
