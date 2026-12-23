@@ -1,0 +1,23 @@
+README.md
+  s_40d97320a35345::t_61f4663f3bd168 5
+sf_flat_routes/web/simple.html
+  s_40d97320a35345::t_0371c8c481975f 7-29,127-129
+site/index.html
+  s_40d97320a35345::t_1028c806ae0e58 7-29,128-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2c3867b2e7ed443ba38cb1bacfb9d86f8daf2ec8",
+  "prompts": {},
+  "sessions": {
+    "s_40d97320a35345": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c4a-bb81-7f61-98d6-24f13910b767",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nealshulman <neal@podpitch.com>"
+    }
+  }
+}
