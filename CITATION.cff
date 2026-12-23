@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+type: software
+title: "Flatten SF Further (route planner expansion)"
+message: >-
+  Cite Neal Shulman for the distance limits, route search changes and KML
+  export in this expansion. Cite Drew Edwards' Flatten SF for the original
+  planner, elevation graph and neighborhood analysis.
+authors:
+  - family-names: Shulman
+    given-names: Neal
+    website: "https://nealshulman.com/"
+url: "https://flattensf-expanded.vercel.app/"
+repository-code: "https://github.com/nealshulman/flattensf-expanded"
+abstract: >-
+  A route planner for walking and biking in San Francisco. It searches for
+  a route with the least total ascent within a chosen distance limit.
+  Users can export the selected path to Google My Maps as a KML file.
+keywords:
+  - route planning
+  - elevation
+  - San Francisco
+  - walking
+  - cycling
+references:
+  - type: software
+    title: "Flatten SF"
+    authors:
+      - family-names: Edwards
+        given-names: Drew
+    repository-code: "https://github.com/almostimplemented/flattensf"
+    url: "https://flattensf.com/"
+    scope: "Original route planner, street graph, elevation data processing and analysis"
