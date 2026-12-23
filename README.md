@@ -2,7 +2,7 @@
 
 Live: https://flattensf-expanded.vercel.app
 
-This is Neal Shulman's expanded version of [Drew Edwards' Flatten SF](https://github.com/almostimplemented/flattensf). The original MIT code license and street/elevation attribution are preserved below.
+This is [Neal Shulman](https://nealshulman.com/)'s expanded version of [Drew Edwards' Flatten SF](https://github.com/almostimplemented/flattensf). The original MIT code license and street/elevation attribution are preserved below.
 
 The A-to-B route finder replaces the original `alpha = 200` cutoff with an explicit distance allowance: 0%, 25%, 50%, 100%, 200%, 300%, or **400% longer** (the default). 400% longer allows five times the shortest physical street distance. The search minimizes total uphill gain within that limit, using the existing quantized elevation graph. It does not minimize maximum slope, promise real-world accessibility, or force longer routes when a shorter one already minimizes climbing.
 
