@@ -1,0 +1,19 @@
+CITATION.cff
+  s_40d97320a35345::t_da03c07e845af2 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "c92b626c59199430db96f756f3ac387aa4f2c35d",
+  "prompts": {},
+  "sessions": {
+    "s_40d97320a35345": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29c4a-bb81-7f61-98d6-24f13910b767",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "nealshulman <neal@podpitch.com>"
+    }
+  }
+}
